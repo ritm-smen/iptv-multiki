@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="frostalgia"><display-name>FROSTALGIA</display-name></channel>
+  <programme start="20261207080013 +0300" stop="20261207082441 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261207082441 +0300" stop="20261207084811 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261207084811 +0300" stop="20261207091113 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261207091113 +0300" stop="20261207093733 +0300" channel="frostalgia"><title lang="ru">Лентяево</title></programme>
+  <programme start="20261207093733 +0300" stop="20261207100033 +0300" channel="frostalgia"><title lang="ru">Утиные истории</title></programme>
+  <programme start="20261207100033 +0300" stop="20261207102345 +0300" channel="frostalgia"><title lang="ru">Пинки и Брейн</title></programme>
+  <programme start="20261207102345 +0300" stop="20261207104520 +0300" channel="frostalgia"><title lang="ru">Император</title></programme>
+  <programme start="20261207104520 +0300" stop="20261207110638 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261207110638 +0300" stop="20261207112543 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261207112543 +0300" stop="20261207114831 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261207114831 +0300" stop="20261207121003 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (2003)</title></programme>
+  <programme start="20261207121003 +0300" stop="20261207123337 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (1987)</title></programme>
+  <programme start="20261207123337 +0300" stop="20261207125451 +0300" channel="frostalgia"><title lang="ru">Что с Энди?</title></programme>
+  <programme start="20261207125451 +0300" stop="20261207130311 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261207130311 +0300" stop="20261207140900 +0300" channel="frostalgia"><title lang="ru">Микки: Однажды под Рождество</title></programme>
+  <programme start="20261207140900 +0300" stop="20261207143054 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261207143054 +0300" stop="20261207145330 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261207145330 +0300" stop="20261207150153 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261207150153 +0300" stop="20261207152511 +0300" channel="frostalgia"><title lang="ru">Эй, Арнольд!</title></programme>
+  <programme start="20261207152511 +0300" stop="20261207154649 +0300" channel="frostalgia"><title lang="ru">Приключения Джеки Чана</title></programme>
+  <programme start="20261207154649 +0300" stop="20261207160759 +0300" channel="frostalgia"><title lang="ru">Джимми Кул</title></programme>
+  <programme start="20261207160759 +0300" stop="20261207163050 +0300" channel="frostalgia"><title lang="ru">Кик Бутовски</title></programme>
+  <programme start="20261207163050 +0300" stop="20261207165249 +0300" channel="frostalgia"><title lang="ru">Ким Пять-с-плюсом</title></programme>
+  <programme start="20261207165249 +0300" stop="20261207171854 +0300" channel="frostalgia"><title lang="ru">Winx</title></programme>
+  <programme start="20261207171854 +0300" stop="20261207174035 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261207174035 +0300" stop="20261207180347 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261207180347 +0300" stop="20261207182453 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261207182453 +0300" stop="20261207184715 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261207184715 +0300" stop="20261207190905 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261207190905 +0300" stop="20261207193426 +0300" channel="frostalgia"><title lang="ru">Дикая семейка Торнберри</title></programme>
+  <programme start="20261207193426 +0300" stop="20261207195706 +0300" channel="frostalgia"><title lang="ru">Кид против Кэт</title></programme>
+  <programme start="20261207195706 +0300" stop="20261207200443 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261207200443 +0300" stop="20261207223709 +0300" channel="frostalgia"><title lang="ru">Гарри Поттер и философский камень</title></programme>
+  <programme start="20261207223709 +0300" stop="20261207225904 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261207225904 +0300" stop="20261207232428 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261207232428 +0300" stop="20261207234703 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261207234703 +0300" stop="20261208001101 +0300" channel="frostalgia"><title lang="ru">Южный парк</title></programme>
+  <programme start="20261208001101 +0300" stop="20261208003243 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261208003243 +0300" stop="20261208005243 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261208080013 +0300" stop="20261208082203 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261208082203 +0300" stop="20261208084850 +0300" channel="frostalgia"><title lang="ru">Волшебные покровители</title></programme>
+  <programme start="20261208084850 +0300" stop="20261208091237 +0300" channel="frostalgia"><title lang="ru">Ох уж эти детки!</title></programme>
+  <programme start="20261208091237 +0300" stop="20261208093731 +0300" channel="frostalgia"><title lang="ru">Чудеса на виражах</title></programme>
+  <programme start="20261208093731 +0300" stop="20261208095905 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261208095905 +0300" stop="20261208101056 +0300" channel="frostalgia"><title lang="ru">Удивительный мир Гамбола</title></programme>
+  <programme start="20261208101056 +0300" stop="20261208103407 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261208103407 +0300" stop="20261208105752 +0300" channel="frostalgia"><title lang="ru">Крутые бобры</title></programme>
+  <programme start="20261208105752 +0300" stop="20261208112051 +0300" channel="frostalgia"><title lang="ru">Пинки и Брейн</title></programme>
+  <programme start="20261208112051 +0300" stop="20261208114316 +0300" channel="frostalgia"><title lang="ru">Бэтмен</title></programme>
+  <programme start="20261208114316 +0300" stop="20261208120650 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (1987)</title></programme>
+  <programme start="20261208120650 +0300" stop="20261208122732 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261208122732 +0300" stop="20261208125343 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261208125343 +0300" stop="20261208130120 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261208130120 +0300" stop="20261208140518 +0300" channel="frostalgia"><title lang="ru">Винни-Пух: новогодний мультфильм</title></programme>
+  <programme start="20261208140518 +0300" stop="20261208142752 +0300" channel="frostalgia"><title lang="ru">Вуншпунш</title></programme>
+  <programme start="20261208142752 +0300" stop="20261208145316 +0300" channel="frostalgia"><title lang="ru">Котопёс</title></programme>
+  <programme start="20261208145316 +0300" stop="20261208150136 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261208150136 +0300" stop="20261208152626 +0300" channel="frostalgia"><title lang="ru">Джимми Нейтрон</title></programme>
+  <programme start="20261208152626 +0300" stop="20261208154937 +0300" channel="frostalgia"><title lang="ru">Детки из класса 402</title></programme>
+  <programme start="20261208154937 +0300" stop="20261208161215 +0300" channel="frostalgia"><title lang="ru">Американский дракон</title></programme>
+  <programme start="20261208161215 +0300" stop="20261208163640 +0300" channel="frostalgia"><title lang="ru">Как говорит Джинджер</title></programme>
+  <programme start="20261208163640 +0300" stop="20261208165820 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261208165820 +0300" stop="20261208172026 +0300" channel="frostalgia"><title lang="ru">Жизнь с Луи</title></programme>
+  <programme start="20261208172026 +0300" stop="20261208174208 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261208174208 +0300" stop="20261208180351 +0300" channel="frostalgia"><title lang="ru">Приключения Джеки Чана</title></programme>
+  <programme start="20261208180351 +0300" stop="20261208182641 +0300" channel="frostalgia"><title lang="ru">Чип и Дейл</title></programme>
+  <programme start="20261208182641 +0300" stop="20261208184947 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261208184947 +0300" stop="20261208191134 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261208191134 +0300" stop="20261208193618 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261208193618 +0300" stop="20261208195750 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (2003)</title></programme>
+  <programme start="20261208195750 +0300" stop="20261208200436 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261208200436 +0300" stop="20261208215058 +0300" channel="frostalgia"><title lang="ru">Гремлины</title></programme>
+  <programme start="20261208215058 +0300" stop="20261208221413 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261208221413 +0300" stop="20261208223838 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261208223838 +0300" stop="20261208230114 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261208230114 +0300" stop="20261208232748 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261208232748 +0300" stop="20261208235038 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261208235038 +0300" stop="20261209001439 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261209001439 +0300" stop="20261209003650 +0300" channel="frostalgia"><title lang="ru">Южный парк</title></programme>
+  <programme start="20261209003650 +0300" stop="20261209005650 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261209080013 +0300" stop="20261209082119 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261209082119 +0300" stop="20261209084505 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261209084505 +0300" stop="20261209090808 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261209090808 +0300" stop="20261209093122 +0300" channel="frostalgia"><title lang="ru">Кот Ик</title></programme>
+  <programme start="20261209093122 +0300" stop="20261209095257 +0300" channel="frostalgia"><title lang="ru">Император</title></programme>
+  <programme start="20261209095257 +0300" stop="20261209095941 +0300" channel="frostalgia"><title lang="ru">Джонни Браво</title></programme>
+  <programme start="20261209095941 +0300" stop="20261209102248 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261209102248 +0300" stop="20261209104214 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261209104214 +0300" stop="20261209110736 +0300" channel="frostalgia"><title lang="ru">Крутые бобры</title></programme>
+  <programme start="20261209110736 +0300" stop="20261209113113 +0300" channel="frostalgia"><title lang="ru">Котопёс</title></programme>
+  <programme start="20261209113113 +0300" stop="20261209115448 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261209115448 +0300" stop="20261209121824 +0300" channel="frostalgia"><title lang="ru">Время приключений — Рождественские тайны</title></programme>
+  <programme start="20261209121824 +0300" stop="20261209124121 +0300" channel="frostalgia"><title lang="ru">Что с Энди?</title></programme>
+  <programme start="20261209124121 +0300" stop="20261209130351 +0300" channel="frostalgia"><title lang="ru">Бэтмен</title></programme>
+  <programme start="20261209130351 +0300" stop="20261209144129 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261209144129 +0300" stop="20261209150324 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261209150324 +0300" stop="20261209152712 +0300" channel="frostalgia"><title lang="ru">Ким Пять-с-плюсом</title></programme>
+  <programme start="20261209152712 +0300" stop="20261209155054 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261209155054 +0300" stop="20261209161418 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261209161418 +0300" stop="20261209163528 +0300" channel="frostalgia"><title lang="ru">Джимми Кул</title></programme>
+  <programme start="20261209163528 +0300" stop="20261209165817 +0300" channel="frostalgia"><title lang="ru">Кик Бутовски</title></programme>
+  <programme start="20261209165817 +0300" stop="20261209171808 +0300" channel="frostalgia"><title lang="ru">Приключения Джеки Чана</title></programme>
+  <programme start="20261209171808 +0300" stop="20261209174139 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261209174139 +0300" stop="20261209180510 +0300" channel="frostalgia"><title lang="ru">Эй, Арнольд!</title></programme>
+  <programme start="20261209180510 +0300" stop="20261209182821 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261209182821 +0300" stop="20261209184957 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261209184957 +0300" stop="20261209191336 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261209191336 +0300" stop="20261209193612 +0300" channel="frostalgia"><title lang="ru">Как говорит Джинджер</title></programme>
+  <programme start="20261209193612 +0300" stop="20261209200045 +0300" channel="frostalgia"><title lang="ru">Чудеса на виражах</title></programme>
+  <programme start="20261209200045 +0300" stop="20261209213905 +0300" channel="frostalgia"><title lang="ru">Вечерний фильм</title></programme>
+  <programme start="20261209213905 +0300" stop="20261209220046 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261209220046 +0300" stop="20261209222431 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261209222431 +0300" stop="20261209224626 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261209224626 +0300" stop="20261209231021 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261209231021 +0300" stop="20261209233222 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261209233222 +0300" stop="20261209235444 +0300" channel="frostalgia"><title lang="ru">Дарья</title></programme>
+  <programme start="20261209235444 +0300" stop="20261210001644 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261210001644 +0300" stop="20261210003845 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261210003845 +0300" stop="20261210004848 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261210004848 +0300" stop="20261210010848 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261210080013 +0300" stop="20261210082146 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261210082146 +0300" stop="20261210084655 +0300" channel="frostalgia"><title lang="ru">Дикая семейка Торнберри</title></programme>
+  <programme start="20261210084655 +0300" stop="20261210090737 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261210090737 +0300" stop="20261210093353 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261210093353 +0300" stop="20261210095528 +0300" channel="frostalgia"><title lang="ru">Император</title></programme>
+  <programme start="20261210095528 +0300" stop="20261210100339 +0300" channel="frostalgia"><title lang="ru">Огги и тараканы</title></programme>
+  <programme start="20261210100339 +0300" stop="20261210102824 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261210102824 +0300" stop="20261210105058 +0300" channel="frostalgia"><title lang="ru">Вуншпунш</title></programme>
+  <programme start="20261210105058 +0300" stop="20261210111400 +0300" channel="frostalgia"><title lang="ru">Что с Энди?</title></programme>
+  <programme start="20261210111400 +0300" stop="20261210113519 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261210113519 +0300" stop="20261210115839 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261210115839 +0300" stop="20261210121951 +0300" channel="frostalgia"><title lang="ru">Пинки и Брейн</title></programme>
+  <programme start="20261210121951 +0300" stop="20261210124317 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (1987)</title></programme>
+  <programme start="20261210124317 +0300" stop="20261210130454 +0300" channel="frostalgia"><title lang="ru">Обычный мультик</title></programme>
+  <programme start="20261210130454 +0300" stop="20261210144211 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261210144211 +0300" stop="20261210150451 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261210150451 +0300" stop="20261210152823 +0300" channel="frostalgia"><title lang="ru">Чародейки</title></programme>
+  <programme start="20261210152823 +0300" stop="20261210154933 +0300" channel="frostalgia"><title lang="ru">Джимми Кул</title></programme>
+  <programme start="20261210154933 +0300" stop="20261210161420 +0300" channel="frostalgia"><title lang="ru">Американский дракон</title></programme>
+  <programme start="20261210161420 +0300" stop="20261210163537 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261210163537 +0300" stop="20261210165910 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261210165910 +0300" stop="20261210171934 +0300" channel="frostalgia"><title lang="ru">Жизнь с Луи</title></programme>
+  <programme start="20261210171934 +0300" stop="20261210174248 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261210174248 +0300" stop="20261210180752 +0300" channel="frostalgia"><title lang="ru">Джимми Нейтрон</title></programme>
+  <programme start="20261210180752 +0300" stop="20261210183125 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (2003)</title></programme>
+  <programme start="20261210183125 +0300" stop="20261210185312 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261210185312 +0300" stop="20261210191605 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261210191605 +0300" stop="20261210193845 +0300" channel="frostalgia"><title lang="ru">Кид против Кэт</title></programme>
+  <programme start="20261210193845 +0300" stop="20261210200213 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261210200213 +0300" stop="20261210220809 +0300" channel="frostalgia"><title lang="ru">Вечерний фильм</title></programme>
+  <programme start="20261210220809 +0300" stop="20261210223010 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261210223010 +0300" stop="20261210225358 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261210225358 +0300" stop="20261210231649 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261210231649 +0300" stop="20261210234326 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261210234326 +0300" stop="20261211000548 +0300" channel="frostalgia"><title lang="ru">Южный парк</title></programme>
+  <programme start="20261211000548 +0300" stop="20261211003050 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261211003050 +0300" stop="20261211005251 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261211005251 +0300" stop="20261211011251 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261211080013 +0300" stop="20261211082119 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261211082119 +0300" stop="20261211084548 +0300" channel="frostalgia"><title lang="ru">Утиные истории 2</title></programme>
+  <programme start="20261211084548 +0300" stop="20261211090700 +0300" channel="frostalgia"><title lang="ru">Пинки и Брейн</title></programme>
+  <programme start="20261211090700 +0300" stop="20261211093024 +0300" channel="frostalgia"><title lang="ru">Император</title></programme>
+  <programme start="20261211093024 +0300" stop="20261211095218 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261211095218 +0300" stop="20261211100409 +0300" channel="frostalgia"><title lang="ru">Удивительный мир Гамбола</title></programme>
+  <programme start="20261211100409 +0300" stop="20261211102825 +0300" channel="frostalgia"><title lang="ru">Вуншпунш</title></programme>
+  <programme start="20261211102825 +0300" stop="20261211104815 +0300" channel="frostalgia"><title lang="ru">Приключения Джеки Чана</title></programme>
+  <programme start="20261211104815 +0300" stop="20261211110921 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261211110921 +0300" stop="20261211113146 +0300" channel="frostalgia"><title lang="ru">Бэтмен</title></programme>
+  <programme start="20261211113146 +0300" stop="20261211115803 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261211115803 +0300" stop="20261211122149 +0300" channel="frostalgia"><title lang="ru">Крутые бобры</title></programme>
+  <programme start="20261211122149 +0300" stop="20261211124916 +0300" channel="frostalgia"><title lang="ru">Волшебные покровители</title></programme>
+  <programme start="20261211124916 +0300" stop="20261211125735 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261211125735 +0300" stop="20261211143737 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261211143737 +0300" stop="20261211145843 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261211145843 +0300" stop="20261211152211 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261211152211 +0300" stop="20261211154410 +0300" channel="frostalgia"><title lang="ru">Ким Пять-с-плюсом</title></programme>
+  <programme start="20261211154410 +0300" stop="20261211160724 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261211160724 +0300" stop="20261211163106 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261211163106 +0300" stop="20261211165332 +0300" channel="frostalgia"><title lang="ru">Жизнь с Луи</title></programme>
+  <programme start="20261211165332 +0300" stop="20261211171449 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261211171449 +0300" stop="20261211173959 +0300" channel="frostalgia"><title lang="ru">Эй, Арнольд!</title></programme>
+  <programme start="20261211173959 +0300" stop="20261211180121 +0300" channel="frostalgia"><title lang="ru">Кик Бутовски</title></programme>
+  <programme start="20261211180121 +0300" stop="20261211182545 +0300" channel="frostalgia"><title lang="ru">Как говорит Джинджер</title></programme>
+  <programme start="20261211182545 +0300" stop="20261211184732 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261211184732 +0300" stop="20261211191058 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261211191058 +0300" stop="20261211193245 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261211193245 +0300" stop="20261211195414 +0300" channel="frostalgia"><title lang="ru">Детки из класса 402</title></programme>
+  <programme start="20261211195414 +0300" stop="20261211200237 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261211200237 +0300" stop="20261211221453 +0300" channel="frostalgia"><title lang="ru">Вечерний фильм</title></programme>
+  <programme start="20261211221453 +0300" stop="20261211223728 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261211223728 +0300" stop="20261211230415 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261211230415 +0300" stop="20261211232631 +0300" channel="frostalgia"><title lang="ru">Лаборатория Декстера</title></programme>
+  <programme start="20261211232631 +0300" stop="20261211235014 +0300" channel="frostalgia"><title lang="ru">Рик и Морти</title></programme>
+  <programme start="20261211235014 +0300" stop="20261212001304 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261212001304 +0300" stop="20261212003743 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261212003743 +0300" stop="20261212005743 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261212080013 +0300" stop="20261212082203 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261212082203 +0300" stop="20261212084517 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (2003)</title></programme>
+  <programme start="20261212084517 +0300" stop="20261212091002 +0300" channel="frostalgia"><title lang="ru">Лентяево</title></programme>
+  <programme start="20261212091002 +0300" stop="20261212093444 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261212093444 +0300" stop="20261212095540 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261212095540 +0300" stop="20261212101914 +0300" channel="frostalgia"><title lang="ru">Черепашки-ниндзя (1987)</title></programme>
+  <programme start="20261212101914 +0300" stop="20261212104033 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261212104033 +0300" stop="20261212110356 +0300" channel="frostalgia"><title lang="ru">Что с Энди?</title></programme>
+  <programme start="20261212110356 +0300" stop="20261212113157 +0300" channel="frostalgia"><title lang="ru">Шрек — праздничный спецвыпуск</title></programme>
+  <programme start="20261212113157 +0300" stop="20261212115455 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261212115455 +0300" stop="20261212121843 +0300" channel="frostalgia"><title lang="ru">Ох уж эти детки!</title></programme>
+  <programme start="20261212121843 +0300" stop="20261212124252 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261212124252 +0300" stop="20261212130431 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261212130431 +0300" stop="20261212144240 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261212144240 +0300" stop="20261212150439 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261212150439 +0300" stop="20261212152717 +0300" channel="frostalgia"><title lang="ru">Американский дракон</title></programme>
+  <programme start="20261212152717 +0300" stop="20261212153732 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261212153732 +0300" stop="20261212155957 +0300" channel="frostalgia"><title lang="ru">Бэтмен</title></programme>
+  <programme start="20261212155957 +0300" stop="20261212162329 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261212162329 +0300" stop="20261212164439 +0300" channel="frostalgia"><title lang="ru">Джимми Кул</title></programme>
+  <programme start="20261212164439 +0300" stop="20261212170903 +0300" channel="frostalgia"><title lang="ru">Как говорит Джинджер</title></programme>
+  <programme start="20261212170903 +0300" stop="20261212173143 +0300" channel="frostalgia"><title lang="ru">Кид против Кэт</title></programme>
+  <programme start="20261212173143 +0300" stop="20261212175526 +0300" channel="frostalgia"><title lang="ru">Тотали Спайс!</title></programme>
+  <programme start="20261212175526 +0300" stop="20261212181701 +0300" channel="frostalgia"><title lang="ru">Император</title></programme>
+  <programme start="20261212181701 +0300" stop="20261212184017 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261212184017 +0300" stop="20261212190251 +0300" channel="frostalgia"><title lang="ru">Вуншпунш</title></programme>
+  <programme start="20261212190251 +0300" stop="20261212192815 +0300" channel="frostalgia"><title lang="ru">Время приключений — Рождественские тайны</title></programme>
+  <programme start="20261212192815 +0300" stop="20261212194941 +0300" channel="frostalgia"><title lang="ru">Кот Ик</title></programme>
+  <programme start="20261212194941 +0300" stop="20261212195718 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261212195718 +0300" stop="20261212224507 +0300" channel="frostalgia"><title lang="ru">Вечерний фильм</title></programme>
+  <programme start="20261212224507 +0300" stop="20261212230730 +0300" channel="frostalgia"><title lang="ru">Южный парк</title></programme>
+  <programme start="20261212230730 +0300" stop="20261212233411 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261212233411 +0300" stop="20261212235701 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261212235701 +0300" stop="20261213002140 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261213002140 +0300" stop="20261213004455 +0300" channel="frostalgia"><title lang="ru">Симпсоны</title></programme>
+  <programme start="20261213004455 +0300" stop="20261213010455 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261213080013 +0300" stop="20261213082119 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261213082119 +0300" stop="20261213084555 +0300" channel="frostalgia"><title lang="ru">Чудеса на виражах</title></programme>
+  <programme start="20261213084555 +0300" stop="20261213091023 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261213091023 +0300" stop="20261213093438 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261213093438 +0300" stop="20261213095343 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261213095343 +0300" stop="20261213100037 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261213100037 +0300" stop="20261213102340 +0300" channel="frostalgia"><title lang="ru">Что с Энди?</title></programme>
+  <programme start="20261213102340 +0300" stop="20261213104306 +0300" channel="frostalgia"><title lang="ru">Покемон</title></programme>
+  <programme start="20261213104306 +0300" stop="20261213110817 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261213110817 +0300" stop="20261213112918 +0300" channel="frostalgia"><title lang="ru">Скуби-Ду</title></programme>
+  <programme start="20261213112918 +0300" stop="20261213115344 +0300" channel="frostalgia"><title lang="ru">Вуншпунш</title></programme>
+  <programme start="20261213115344 +0300" stop="20261213121456 +0300" channel="frostalgia"><title lang="ru">Пинки и Брейн</title></programme>
+  <programme start="20261213121456 +0300" stop="20261213123946 +0300" channel="frostalgia"><title lang="ru">Инспектор Гаджет спасает Рождество</title></programme>
+  <programme start="20261213123946 +0300" stop="20261213130216 +0300" channel="frostalgia"><title lang="ru">Бэтмен</title></programme>
+  <programme start="20261213130216 +0300" stop="20261213134902 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261213134902 +0300" stop="20261213141035 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261213141035 +0300" stop="20261213143318 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261213143318 +0300" stop="20261213145517 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261213145517 +0300" stop="20261213151841 +0300" channel="frostalgia"><title lang="ru">Обычный мультик</title></programme>
+  <programme start="20261213151841 +0300" stop="20261213153950 +0300" channel="frostalgia"><title lang="ru">Кик Бутовски</title></programme>
+  <programme start="20261213153950 +0300" stop="20261213160336 +0300" channel="frostalgia"><title lang="ru">Ким Пять-с-плюсом</title></programme>
+  <programme start="20261213160336 +0300" stop="20261213162614 +0300" channel="frostalgia"><title lang="ru">Американский дракон</title></programme>
+  <programme start="20261213162614 +0300" stop="20261213164919 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261213164919 +0300" stop="20261213171159 +0300" channel="frostalgia"><title lang="ru">Кид против Кэт</title></programme>
+  <programme start="20261213171159 +0300" stop="20261213173719 +0300" channel="frostalgia"><title lang="ru">Губка Боб</title></programme>
+  <programme start="20261213173719 +0300" stop="20261213175757 +0300" channel="frostalgia"><title lang="ru">Жизнь с Луи</title></programme>
+  <programme start="20261213175757 +0300" stop="20261213182134 +0300" channel="frostalgia"><title lang="ru">Винни-Пух</title></programme>
+  <programme start="20261213182134 +0300" stop="20261213184310 +0300" channel="frostalgia"><title lang="ru">Финес и Ферб</title></programme>
+  <programme start="20261213184310 +0300" stop="20261213190639 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261213190639 +0300" stop="20261213192817 +0300" channel="frostalgia"><title lang="ru">Анимашки</title></programme>
+  <programme start="20261213192817 +0300" stop="20261213195004 +0300" channel="frostalgia"><title lang="ru">Лило и Стич</title></programme>
+  <programme start="20261213195004 +0300" stop="20261213195956 +0300" channel="frostalgia"><title lang="ru">Огги и тараканы</title></programme>
+  <programme start="20261213195956 +0300" stop="20261213221327 +0300" channel="frostalgia"><title lang="ru">Вечерний фильм</title></programme>
+  <programme start="20261213221327 +0300" stop="20261213234513 +0300" channel="frostalgia"><title lang="ru">Дневной мультфильм</title></programme>
+  <programme start="20261213234513 +0300" stop="20261214001013 +0300" channel="frostalgia"><title lang="ru">Футурама</title></programme>
+  <programme start="20261214001013 +0300" stop="20261214003229 +0300" channel="frostalgia"><title lang="ru">Дарья</title></programme>
+  <programme start="20261214003229 +0300" stop="20261214004044 +0300" channel="frostalgia"><title lang="ru">Том и Джерри</title></programme>
+  <programme start="20261214004044 +0300" stop="20261214010044 +0300" channel="frostalgia"><title lang="ru">Удивительный мир Гамбола</title></programme>
+</tv>

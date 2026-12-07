@@ -1,0 +1,10 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/frostalgia.xml,https://jtx-online.ru/wp-content/plugins/xml-generator/epg-jtx.xml"
+#EXTINF:-1 tvg-id="foxkids-fan" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/foxkids.png" group-title="Мультики",Fox Kids (фанатский эфир)
+#EXTVLCOPT:http-referrer=https://foxkids.club/
+https://stream.foxkids.club/hls/test/index.m3u8
+#EXTINF:-1 tvg-id="jetix-vk" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/jetix.png" group-title="Мультики",JETIX прямая трансляция
+https://vkvideo.ru/live-34167169_456242039
+#EXTINF:-1 tvg-id="jtx" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/jtx.png" group-title="Мультики",JTX Online
+https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
+#EXTINF:-1 tvg-id="frostalgia" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/frostalgia.png" group-title="Мультики",FROSTALGIA
+https://live.vkvideo.ru/frostalgia/
