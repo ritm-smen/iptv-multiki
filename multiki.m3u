@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/frostalgia.xml,https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/foxkids.xml,https://jtx-online.ru/wp-content/plugins/xml-generator/epg-jtx.xml"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/frostalgia.xml,https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/foxkids.xml,https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/soyuz.xml,https://jtx-online.ru/wp-content/plugins/xml-generator/epg-jtx.xml"
 #EXTINF:-1 tvg-id="foxkids-fan" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/foxkids.png" group-title="Мультики",Fox Kids (фанатский эфир)
 #EXTVLCOPT:http-referrer=https://foxkids.club/
 https://stream.foxkids.club/hls/test/index.m3u8
@@ -14,3 +14,5 @@ https://rutube.ru/live/video/bc2933d28daf33f5a68257ebc72787cd/
 https://rutube.ru/live/video/76de13007ff82a001f786f148e9fd39a/
 #EXTINF:-1 tvg-id="gold" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/gold_round.png" group-title="Мультики",Золотая коллекция мультфильмов
 https://rutube.ru/live/video/25a96d214a176541fba1d342ac760ee9/
+#EXTINF:-1 tvg-id="soyuz" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/soyuz_round.png" group-title="Мультики",Ну, погоди! и Простоквашино
+https://rutube.ru/video/71dc7a26045d01413e389feb7bdaa419/#tv=38e1ca0ded7eb762e6c1d44a1ce0ddba
