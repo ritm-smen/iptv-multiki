@@ -12,3 +12,5 @@ https://live.vkvideo.ru/frostalgia/
 https://rutube.ru/live/video/bc2933d28daf33f5a68257ebc72787cd/
 #EXTINF:-1 tvg-id="multach" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/multach_round.png" group-title="Мультики",Мультач
 https://rutube.ru/live/video/76de13007ff82a001f786f148e9fd39a/
+#EXTINF:-1 tvg-id="gold" tvg-logo="https://raw.githubusercontent.com/ritm-smen/iptv-multiki/main/logos/gold_round.png" group-title="Мультики",Золотая коллекция мультфильмов
+https://rutube.ru/live/video/25a96d214a176541fba1d342ac760ee9/
