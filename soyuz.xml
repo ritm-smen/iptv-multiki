@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-  <channel id="soyuz"><display-name>Ну, погоди! и Простоквашино</display-name></channel>
+  <channel id="soyuz"><display-name>Советские мультики</display-name></channel>
   <programme start="20261205193243 +0300" stop="20261205220904 +0300" channel="soyuz"><title lang="ru">Ну, погоди! 16 серий(1969-1986)</title></programme>
   <programme start="20261205220904 +0300" stop="20261205230031 +0300" channel="soyuz"><title lang="ru">Трое из Простоквашино Сборник (1978-1984)</title></programme>
   <programme start="20261205230031 +0300" stop="20261205232933 +0300" channel="soyuz"><title lang="ru">Возвращение блудного попугая.</title></programme>
